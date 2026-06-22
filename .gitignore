@@ -14,7 +14,7 @@ frontend/.env
 *.key
 *.pem
 *.p12
-
+*.json
 mini-hcm-assessment-firebase-adminsdk-*.json
 
 .vscode/
